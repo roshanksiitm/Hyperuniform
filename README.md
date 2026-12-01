@@ -42,7 +42,7 @@ This project explores two primary finite-size boundary geometries to evaluate ed
 │   ├── structure_factor.py        # Computes S(k) and verifies stealthiness parameter (χ)
 │   └── export_gds.py              # Exports meta-atom coordinates to GDSII / CAD formats
 ├── simulations/
-│   ├── fdtd_setup/                # Electromagnetic simulation templates
+│   ├── FEA/FTDT_setup/                # Electromagnetic simulation templates
 │   └── scattering_analysis/       # Far-field radiation and transmission scripts
 └── results/
     └── figures/                   # Structure factor plots and field profiles
